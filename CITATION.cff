@@ -3,7 +3,7 @@ title: "RBD: Reduced Bootstrap Dimension Resampling for Machine Learning"
 message: "If you use this software, please cite both the software and the associated research papers."
 type: software
 version: 0.1.0
-date-released: "2026-12-21"
+date-released: "2026-12-22"
 license: AGPL-3.0-or-later
 
 authors:
@@ -21,7 +21,7 @@ authors:
      affiliation: Department of Computer Science and Engineering, University of Cádiz, Avda. Universidad de Cádiz 10, Puerto Real, Cádiz, 11519, Spain
       
 # Associated manuscript pending submission:
-# Silva-Ramírez, E.L., Dorvigny-Dorvigny, D. & Cabrera-Sánchez, J.F.
+# Silva-Ramírez, E.-L., Dorvigny-Dorvigny, D. & Cabrera-Sánchez, J.-F.
 # RBD: A Python library for reduced bootstrap resampling with six
 # variants for machine learning algorithms. Submitted manuscript.
       
@@ -45,7 +45,7 @@ keywords:
 abstract: >-
   Resampling is a foundational technique in statistical learning. However, classical bootstrap 
   methods often become computationally prohibitive in modern machine learning pipelines due to
-  their need to replicate the full original sample size. This article presents RBD, an open-source
+  their need to replicate the full original sample size. RBD is an open-source
   Python library implementing Reduced Bootstrap Dimension, a family of reduced-size bootstrap
   methods that generate smaller subsamples to reduce training costs. The package supports six 
   resampling variants and returns either index sets or subsamples for downstream learners. 
@@ -64,7 +64,7 @@ references:
         family-names: López-Coello
     journal: "Engineering Applications of Artificial Intelligence"
     volume: 149
-    pages: "110382"
+    notes: "Article 110382"
     year: 2025
     doi: "10.1016/j.engappai.2025.110382"
   - type: conference-paper
