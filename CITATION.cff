@@ -1,0 +1,108 @@
+cff-version: 1.2.0
+title: "RBD: Reduced Bootstrap Dimension Resampling for Machine Learning"
+message: "If you use this software, please cite both the software and the associated research papers."
+type: software
+version: 0.1.0
+date-released: "2026-12-21"
+license: AGPL-3.0-or-later
+
+authors:
+   - given-names: Esther-Lydia
+     family-names: Silva-Ramírez
+     orcid: https://orcid.org/0000-0003-2067-6019
+     affiliation: Department of Computer Science and Engineering, University of Cádiz, Avda. Universidad de Cádiz 10, Puerto Real, Cádiz, 11519, Spain
+   - given-names: Darvis
+     family-names: Dorvigny-Dorvigny
+     orcid: https://orcid.org/0000-0002-1092-7868
+     affiliation: Department of Cibersecurity. University of Informatics Sciences, Carretera a San Antonio de los Baños, Km 2 ½, reparto Torrens, municipio Boyeros, La Habana, 19370, Cuba
+   - given-names: Juan-Francisco
+     family-names: Cabrera-Sánchez
+     orcid: https://orcid.org/0000-0002-1005-4788
+     affiliation: Department of Computer Science and Engineering, University of Cádiz, Avda. Universidad de Cádiz 10, Puerto Real, Cádiz, 11519, Spain
+      
+# Associated manuscript pending submission:
+# Silva-Ramírez, E.L., Dorvigny-Dorvigny, D. & Cabrera-Sánchez, J.F.
+# RBD: A Python library for reduced bootstrap resampling with six
+# variants for machine learning algorithms. Submitted manuscript.
+      
+repository-code: https://github.com/elsilvaramirez/RBD
+
+# doi: zenodo....
+
+keywords:
+  - bootstrap
+  - resampling
+  - reduced-bootstrap-dimension
+  - bagging
+  - ensemble-learning
+  - machine-learning
+  - scikit-learn
+  - big-data
+  - training-time-reduction
+  - computational-efficiency
+  - green-ai
+
+abstract: >-
+  Resampling is a foundational technique in statistical learning. However, classical bootstrap 
+  methods often become computationally prohibitive in modern machine learning pipelines due to
+  their need to replicate the full original sample size. This article presents RBD, an open-source
+  Python library implementing Reduced Bootstrap Dimension, a family of reduced-size bootstrap
+  methods that generate smaller subsamples to reduce training costs. The package supports six 
+  resampling variants and returns either index sets or subsamples for downstream learners. 
+  RBD enables reproducible integration of reduced bootstrap resampling into machine learning 
+  workflows. Empirical results show lower execution times without compromising predictive accuracy.
+  
+references:
+  - type: article
+    title: "REDIBAGG: Reducing the training set size in ensemble machine learning-based prediction models"
+    authors:
+      - given-names: Esther-Lydia
+        family-names: Silva-Ramírez
+      - given-names: Juan-Francisco
+        family-names: Cabrera-Sánchez
+      - given-names: Manuel
+        family-names: López-Coello
+    journal: "Engineering Applications of Artificial Intelligence"
+    volume: 149
+    pages: "110382"
+    year: 2025
+    doi: "10.1016/j.engappai.2025.110382"
+  - type: conference-paper
+    title: "Bagging classification models with reduced bootstrap"
+    authors:
+      - given-names: Rafael
+        family-names: Pino-Mejías
+      - given-names: María-Dolores
+        family-names: Cubiles-de-la-Vega
+      - given-names: Manuel
+        family-names: López-Coello
+      - given-names: Esther-Lydia
+        family-names: Silva-Ramírez
+      - given-names: María-Dolores
+        family-names: Jiménez-Gamero
+    collection-title: "Lecture Notes in Computer Science"
+    volume: 3138
+    start: 966
+    end: 973
+    year: 2004
+    publisher:
+      name: Springer
+    doi: "10.1007/978-3-540-27868-9_106"
+  - type: article
+    title: "Reduced bootstrap aggregating of learning algorithms"
+    authors:
+      - given-names: Rafael
+        family-names: Pino-Mejías
+      - given-names: María-Dolores
+        family-names: Jiménez-Gamero
+      - given-names: María-Dolores
+        family-names: Cubiles-de-la-Vega
+      - given-names: Antonio
+        family-names: Pascual-Acosta
+    journal: "Pattern Recognition Letters"
+    volume: 29
+    issue: 3
+    start: 265
+    end: 271
+    year: 2008
+    doi: "10.1016/j.patrec.2007.10.002"

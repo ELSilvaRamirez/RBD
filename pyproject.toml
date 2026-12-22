@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "RBD"
+version = "0.1.0"
+description = "RBD: Reduced Bootstrap Dimension Resampling for Machine Learning"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+
+authors = [
+     {name = "Esther-Lydia Silva-Ramı́rez", email = "esther.silva@uca.es"},
+     {name = "Darvis Dorvigny-Dorvigny", email = "ddorvigny@uci.cu"},
+     {name = "Juan-Francisco Cabrera-Sánchez", email = "juanfrancisco.cabrera@uca.es	"},
+ ]
+
+keywords = [
+    "bootstrap",
+    "resampling",
+    "reduced-bootstrap-dimension",
+    "bagging",
+    "ensemble-learning",
+    "machine-learning",
+    "scikit-learn",
+    "big-data",
+    "training-time-reduction",
+    "computational-efficiency",
+    "green-ai",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy",
+    "scikit-learn",
+]
+
+[project.optional-dependencies]
+bench = ["pandas", "tqdm", "scipy"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/elsilvaramirez/RBD"
+Repository = "https://github.com/elsilvaramirez/RBD"
+Issues = "https://github.com/elsilvaramirez/RBD/issues"
+
+[tool.setuptools.packages.find]
+include = ["RBD*"]
